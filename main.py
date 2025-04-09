@@ -70,6 +70,7 @@ def main():
     print("There are 2 indicators")
     print("The 1st one displays the live result from your guess")
     print("The 2nd one displays your current known letters")
+    print(" ")
     print("X = Not Right/No Letter")
     print("W = Right letter but Wrong place")
     print("O = Right letter and Right place")

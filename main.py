@@ -47,6 +47,7 @@ def murdle(numRandWord):
             
         print("".join(listPrint))
         print("What you have so far: ", "".join(listWordDone))
+        print("_________________________________________________________________")
         
         while True:
             guess = input("Guess: ")

@@ -79,7 +79,7 @@ def main():
     print("The maximum word length is 16.")
     print(" ")
     print("----------------------------------------TO ESCAPE----------------------------------------")
-    print("\ctrl-c\ to escape at any time")
+    print("CTRL-C to escape the terminal and leave the game at any time")
     print(" ")
     print("-----------------------------------LET THE GAMES BEGIN!-----------------------------------")
     print(" ")

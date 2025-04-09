@@ -4,7 +4,7 @@ words = ['a', 'aa', 'aaa', 'aaron', 'ab', 'abandoned', 'abc', 'aberdeen', 'abili
 
 
 
-def wordle(numRandWord):
+def murdle(numRandWord):
     randWordList = []
     for i in range(len(words)):
         if len(list(words[i])) == numRandWord:
@@ -59,6 +59,30 @@ def wordle(numRandWord):
     
 
 def main():
+    print("Hey There, Welcome to MURDLE (Multiple Wordle)!")
+    print(" ")
+    print("--------------------------------------INSTRUCTIONS--------------------------------------")
+    print("1. Enter the number of how many letters you want in the word.")
+    print("2. Keep guessing words till you get it right, use clues from previous guessed words to help you.")
+    print(" ")
+    print("-------------------------------------------UI-------------------------------------------")
+    print("There are 2 indicators")
+    print("The 1st one displays the live result from your guess")
+    print("The 2nd one displays your current known letters")
+    print("X = Not Right/No Letter")
+    print("W = Right letter but Wrong place")
+    print("O = Right letter and Right place")
+    print(" ")
+    print("------------------------------------------RULES------------------------------------------")
+    print("You don't have to guess real worlds, any input of the right length is valid, but might not be right.")
+    print("You have infinite guesses to make the game easier at longer words.")
+    print("The maximum word length is 16.")
+    print(" ")
+    print("----------------------------------------TO ESCAPE----------------------------------------")
+    print("\ctrl-c\ to escape at any time")
+    print(" ")
+    print("-----------------------------------LET THE GAMES BEGIN!-----------------------------------")
+    print(" ")
     while True:
         try:
             numRandWord = int(input("How many letters in your word: "))
@@ -73,7 +97,7 @@ def main():
         else:
             break
    
-    wordle(numRandWord)
+    murdle(numRandWord)
 
     print("CONGRATS")
 

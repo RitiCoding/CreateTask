@@ -117,19 +117,22 @@ def main():
     print("-----------------------------------LET THE GAMES BEGIN!-----------------------------------")
     print(" ")
 
+    # Establishing the length of the word
     while True:
         try:
             numRandWord = int(input("How many letters in your word: "))
-            break
         except ValueError:
             print("Try Again")
-
-    while True:
+            continue
         if numRandWord > 16:
             print("Try Again")
-            numRandWord = int(input("How many letters in your word: "))
+            continue
+        elif numRandWord < 1:
+            print("Try Again")
+            continue
         else:
             break
+        
    
     guesses = wordle(numRandWord)
 

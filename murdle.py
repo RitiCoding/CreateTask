@@ -75,7 +75,7 @@ def murdle(numRandWord):
         # Loop to keep guessing until the correct word is found
         while True:
             print(" ")
-            guess = input("Guess: ")
+            guess = input("Guess:                 ")
             if guess == "z!":
                 print("Thanks for playing!")
                 exit()
